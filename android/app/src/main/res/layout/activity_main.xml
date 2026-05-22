@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:padding="32dp"
+    android:background="#0D0D0D">
+
+    <TextView
+        android:text="SUSTURUCU"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:textSize="28sp"
+        android:letterSpacing="0.3"
+        android:textColor="#E8E8E8"
+        android:fontFamily="monospace"
+        android:layout_marginBottom="4dp"/>
+
+    <TextView
+        android:text="adaptive noise suppressor"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:textSize="12sp"
+        android:textColor="#666666"
+        android:fontFamily="monospace"
+        android:layout_marginBottom="48dp"/>
+
+    <!-- Status indicator -->
+    <TextView
+        android:id="@+id/tvStatus"
+        android:text="○ Standby"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:textSize="18sp"
+        android:textColor="#AAAAAA"
+        android:fontFamily="monospace"
+        android:layout_marginBottom="8dp"/>
+
+    <TextView
+        android:id="@+id/tvDelay"
+        android:text="Hardware delay: not calibrated"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:textSize="11sp"
+        android:textColor="#555555"
+        android:fontFamily="monospace"
+        android:layout_marginBottom="48dp"/>
+
+    <!-- Enable toggle -->
+    <Switch
+        android:id="@+id/switchEnabled"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="  Noise cancellation"
+        android:textColor="#CCCCCC"
+        android:textSize="15sp"
+        android:fontFamily="monospace"
+        android:layout_marginBottom="32dp"/>
+
+    <!-- Calibrate button -->
+    <Button
+        android:id="@+id/btnCalibrate"
+        android:layout_width="260dp"
+        android:layout_height="52dp"
+        android:text="CALIBRATE THIS DEVICE"
+        android:textSize="12sp"
+        android:letterSpacing="0.15"
+        android:fontFamily="monospace"
+        android:backgroundTint="#1A1A1A"
+        android:strokeColor="#444444"
+        style="@style/Widget.MaterialComponents.Button.OutlinedButton"
+        android:textColor="#AAAAAA"/>
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Calibrate in a quiet room, headphones plugged in.\nMeasures your device's exact audio round-trip delay."
+        android:textSize="10sp"
+        android:textColor="#444444"
+        android:fontFamily="monospace"
+        android:gravity="center"
+        android:layout_marginTop="12dp"
+        android:layout_marginBottom="48dp"/>
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Works on periodic noise only.\nDoes not replace hardware ANC."
+        android:textSize="10sp"
+        android:textColor="#333333"
+        android:fontFamily="monospace"
+        android:gravity="center"/>
+
+</LinearLayout>
